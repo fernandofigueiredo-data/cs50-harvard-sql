@@ -15,6 +15,12 @@ Consultas, modelagem relacional, ETL, views e otimização com índices em **SQL
 
 ---
 
+## In English
+
+All 19 problem sets of Harvard's CS50's Introduction to Databases with SQL, solved in SQLite and MySQL: queries, relational modeling, ETL, views and index optimization. Every solution is checked automatically against the course's official databases (84 checks on every push via GitHub Actions; databases of up to 1.6 million rows).
+
+Highlight: on the your.harvard enrollment database, 5 indexes cut full table scans from 10 to 2 and the slowest query from 349 ms to 4 ms, with the storage cost (+38 MB) measured and discussed.
+
 ## Destaques
 
 | | Problema | O que foi feito | Resultado |
